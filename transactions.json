@@ -1,0 +1,47 @@
+[
+    {
+        "transactionReferance":"AB-1589974",
+        "transactionValue":"100",
+        "transactionCurrency":"JOD",
+              "branch":"0126",
+"basic":"562698",
+"suffix":"500",
+"transactionType":"C",
+"transferType":"Internal",
+"transactionDate":"01/19/2026"
+    },
+    {
+        "transactionReferance":"AB-1779974",
+        "transactionValue":"500.34",
+        "transactionCurrency":"USD",
+              "branch":"0126",
+"basic":"562698",
+"suffix":"500",
+"transactionType":"D",
+"transferType":"EXTERNAL",
+"transactionDate":"10/05/2025"
+    },
+
+      {
+        "transactionReferance":"AB-0089974",
+        "transactionValue":"50",
+        "transactionCurrency":"SAR",
+               "branch":"0127",
+"basic":"579098",
+"suffix":"501",
+"transactionType":"C",
+"transferType":"VISA",
+"transactionDate":"05/03/2026"
+    },
+    {
+        "transactionReferance":"AB-1774364",
+        "transactionValue":"102.34",
+        "transactionCurrency":"USD",
+              "branch":"0127",
+"basic":"579098",
+"suffix":"501",
+"transactionType":"D",
+"transferType":"EXTERNAL",
+"transactionDate":"10/05/2024"
+    }
+]
