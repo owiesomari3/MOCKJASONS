@@ -1,6 +1,6 @@
 [
     {
-        "transactionReferance":"AB-1589974",
+        "transactionReferance":"owies-1589974",
         "transactionValue":"100",
         "transactionCurrency":"JOD",
               "branch":"0126",
@@ -11,7 +11,7 @@
 "transactionDate":"01/19/2026"
     },
     {
-        "transactionReferance":"AB-1779974",
+        "transactionReferance":"owies-1779974",
         "transactionValue":"500.34",
         "transactionCurrency":"USD",
               "branch":"0126",
@@ -23,7 +23,7 @@
     },
 
       {
-        "transactionReferance":"AB-0089974",
+        "transactionReferance":"Haneen-0089974",
         "transactionValue":"50",
         "transactionCurrency":"SAR",
                "branch":"0127",
@@ -34,7 +34,7 @@
 "transactionDate":"05/03/2026"
     },
     {
-        "transactionReferance":"AB-1774364",
+        "transactionReferance":"Haneen-1774364",
         "transactionValue":"102.34",
         "transactionCurrency":"USD",
               "branch":"0127",
