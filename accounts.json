@@ -1,27 +1,26 @@
 [
-    {
-        "nickname":"owies",
-        "branch":"0126",
-"basic":"562698",
-"suffix":"500",
-"availableBalance":"500.3",
-"currency":"JOD"
-    },
-    {
-                "nickname":"Haneen",
-         "branch":"0127",
-"basic":"579098",
-"suffix":"501",
-"availableBalance":"1500",
-"currency":"USD"
-    },
-    {
-                "nickname":"Malk",
-         "branch":"0118",
-"basic":"659044",
-"suffix":"504",
-"availableBalance":"100",
-"currency":"SAR"
-    }
-
+  {
+    "nickname": "owies",
+    "branch": "0126",
+    "basic": "562698",
+    "suffix": "500",
+    "availableBalance": "500.3",
+    "currency": "JOD"
+  },
+  {
+    "nickname": "Haneen",
+    "branch": "0127",
+    "basic": "579098",
+    "suffix": "501",
+    "availableBalance": "1500",
+    "currency": "USD"
+  },
+  {
+    "nickname": "Malk",
+    "branch": "0118",
+    "basic": "659044",
+    "suffix": "504",
+    "availableBalance": "100",
+    "currency": "SAR"
+  }
 ]
